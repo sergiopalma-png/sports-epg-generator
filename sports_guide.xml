@@ -23,153 +23,13 @@
     <category lang="en">NFL</category>
   </programme>
   <programme start="20261212170000 +0000" stop="20261212200000 +0000" channel="sports-daily-guide">
-    <title lang="en">GT VS FLA</title>
-    <sub-title lang="en">NCAA Basketball on ESPNU</sub-title>
-    <desc lang="en">GT VS FLA (NCAA Basketball) - Final</desc>
-    <credits>
-      <presenter>ESPNU</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261212170000 +0000" stop="20261212200000 +0000" channel="sports-daily-guide">
-    <title lang="en">UCF @ IU</title>
-    <sub-title lang="en">NCAA Basketball on FS1</sub-title>
-    <desc lang="en">UCF @ IU (NCAA Basketball) - Final</desc>
-    <credits>
-      <presenter>FS1</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212210000 +0000" channel="sports-daily-guide">
-    <title lang="en">NJ @ BOS</title>
-    <sub-title lang="en">NHL on MSGSN/NHL Net</sub-title>
-    <desc lang="en">NJ @ BOS (NHL) - Final</desc>
-    <credits>
-      <presenter>MSGSN</presenter>
-      <presenter>NHL Net</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212210000 +0000" channel="sports-daily-guide">
-    <title lang="en">MTL @ CBJ</title>
-    <sub-title lang="en">NHL on ESPN+/CBJNHL</sub-title>
-    <desc lang="en">MTL @ CBJ (NHL) - Final</desc>
-    <credits>
-      <presenter>ESPN+</presenter>
-      <presenter>CBJNHL</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261212190000 +0000" stop="20261212220000 +0000" channel="sports-daily-guide">
-    <title lang="en">PSU @ ILL</title>
-    <sub-title lang="en">NCAA Basketball on FS1</sub-title>
-    <desc lang="en">PSU @ ILL (NCAA Basketball) - Final</desc>
-    <credits>
-      <presenter>FS1</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261212190000 +0000" stop="20261212220000 +0000" channel="sports-daily-guide">
-    <title lang="en">MRMK @ MSU</title>
-    <sub-title lang="en">NCAA Basketball on BTN</sub-title>
-    <desc lang="en">MRMK @ MSU (NCAA Basketball) - Final</desc>
-    <credits>
-      <presenter>BTN</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261212190000 +0000" stop="20261212220000 +0000" channel="sports-daily-guide">
-    <title lang="en">WGA @ VAN</title>
-    <sub-title lang="en">NCAA Basketball on SEC Network</sub-title>
-    <desc lang="en">WGA @ VAN (NCAA Basketball) - Final</desc>
-    <credits>
-      <presenter>SEC Network</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261212190000 +0000" stop="20261212220000 +0000" channel="sports-daily-guide">
-    <title lang="en">ULM VS MISS</title>
-    <sub-title lang="en">NCAA Basketball on SECN+</sub-title>
-    <desc lang="en">ULM VS MISS (NCAA Basketball) - Final</desc>
-    <credits>
-      <presenter>SECN+</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261212193000 +0000" stop="20261212223000 +0000" channel="sports-daily-guide">
-    <title lang="en">TNTC @ ARIZ</title>
-    <sub-title lang="en">NCAA Basketball on CBSSN</sub-title>
-    <desc lang="en">TNTC @ ARIZ (NCAA Basketball) - Final</desc>
-    <credits>
-      <presenter>CBSSN</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261212203000 +0000" stop="20261212233000 +0000" channel="sports-daily-guide">
-    <title lang="en">PIT @ TB</title>
-    <sub-title lang="en">NHL on ESPN+/The Spot - MTN</sub-title>
-    <desc lang="en">PIT @ TB (NHL) - Final/SO</desc>
-    <credits>
-      <presenter>ESPN+</presenter>
-      <presenter>The Spot - MTN</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261212203000 +0000" stop="20261212233000 +0000" channel="sports-daily-guide">
-    <title lang="en">WPG @ MIN</title>
-    <sub-title lang="en">NHL on ESPN+/MINNHL</sub-title>
-    <desc lang="en">WPG @ MIN (NHL) - Final</desc>
-    <credits>
-      <presenter>ESPN+</presenter>
-      <presenter>MINNHL</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261212203000 +0000" stop="20261212233000 +0000" channel="sports-daily-guide">
-    <title lang="en">SJU VS ALA</title>
-    <sub-title lang="en">NCAA Basketball on ESPN</sub-title>
-    <desc lang="en">SJU VS ALA (NCAA Basketball) - Final</desc>
-    <credits>
-      <presenter>ESPN</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261212210000 +0000" stop="20261213000000 +0000" channel="sports-daily-guide">
-    <title lang="en">LOU @ UK</title>
-    <sub-title lang="en">NCAA Basketball on ABC</sub-title>
-    <desc lang="en">LOU @ UK (NCAA Basketball) - Final</desc>
+    <title lang="en">PV VS SCST</title>
+    <sub-title lang="en">NCAA Football on ABC</sub-title>
+    <desc lang="en">PV VS SCST (NCAA Football) - Final</desc>
     <credits>
       <presenter>ABC</presenter>
     </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261212213000 +0000" stop="20261213003000 +0000" channel="sports-daily-guide">
-    <title lang="en">CSUF @ BYU</title>
-    <sub-title lang="en">NCAA Basketball on CBSSN</sub-title>
-    <desc lang="en">CSUF @ BYU (NCAA Basketball) - Final</desc>
-    <credits>
-      <presenter>CBSSN</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213010000 +0000" channel="sports-daily-guide">
-    <title lang="en">MIL @ MEM</title>
-    <sub-title lang="en">NBA on NBA TV/MyMi</sub-title>
-    <desc lang="en">MIL @ MEM (NBA) - Final</desc>
-    <credits>
-      <presenter>NBA TV</presenter>
-      <presenter>MyMi</presenter>
-    </credits>
-    <category lang="en">NBA</category>
-  </programme>
-  <programme start="20261212225000 +0000" stop="20261213015000 +0000" channel="sports-daily-guide">
-    <title lang="en">MIA VS TEX</title>
-    <sub-title lang="en">NCAA Basketball on ESPN</sub-title>
-    <desc lang="en">MIA VS TEX (NCAA Basketball) - Final/OT</desc>
-    <credits>
-      <presenter>ESPN</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
+    <category lang="en">NCAA Football</category>
   </programme>
   <programme start="20261212233000 +0000" stop="20261213023000 +0000" channel="sports-daily-guide">
     <title lang="en">CLT @ NE</title>
@@ -180,133 +40,6 @@
     </credits>
     <category lang="en">MLS</category>
   </programme>
-  <programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="sports-daily-guide">
-    <title lang="en">CHA @ WSH</title>
-    <sub-title lang="en">NBA on MNMT</sub-title>
-    <desc lang="en">CHA @ WSH (NBA) - Final</desc>
-    <credits>
-      <presenter>MNMT</presenter>
-    </credits>
-    <category lang="en">NBA</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="sports-daily-guide">
-    <title lang="en">ANA @ BUF</title>
-    <sub-title lang="en">NHL on ESPN+/MSGB</sub-title>
-    <desc lang="en">ANA @ BUF (NHL) - Final/OT</desc>
-    <credits>
-      <presenter>ESPN+</presenter>
-      <presenter>MSGB</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="sports-daily-guide">
-    <title lang="en">VGK @ TOR</title>
-    <sub-title lang="en">NHL on ESPN+/Scripps Sports</sub-title>
-    <desc lang="en">VGK @ TOR (NHL) - Final/OT</desc>
-    <credits>
-      <presenter>ESPN+</presenter>
-      <presenter>Scripps Sports</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="sports-daily-guide">
-    <title lang="en">EDM @ OTT</title>
-    <sub-title lang="en">NHL on NHL Net</sub-title>
-    <desc lang="en">EDM @ OTT (NHL) - Final/OT</desc>
-    <credits>
-      <presenter>NHL Net</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="sports-daily-guide">
-    <title lang="en">FLA @ DET</title>
-    <sub-title lang="en">NHL on ESPN+/Scripps Sports</sub-title>
-    <desc lang="en">FLA @ DET (NHL) - Final/SO</desc>
-    <credits>
-      <presenter>ESPN+</presenter>
-      <presenter>Scripps Sports</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="sports-daily-guide">
-    <title lang="en">UTA @ CHI</title>
-    <sub-title lang="en">NHL on ESPN+/CHSN</sub-title>
-    <desc lang="en">UTA @ CHI (NHL) - Final</desc>
-    <credits>
-      <presenter>ESPN+</presenter>
-      <presenter>CHSN</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="sports-daily-guide">
-    <title lang="en">MIZ VS NEB</title>
-    <sub-title lang="en">NCAA Basketball on ESPNU</sub-title>
-    <desc lang="en">MIZ VS NEB (NCAA Basketball) - Final/OT</desc>
-    <credits>
-      <presenter>ESPNU</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261213003000 +0000" stop="20261213033000 +0000" channel="sports-daily-guide">
-    <title lang="en">ORL @ PHI</title>
-    <sub-title lang="en">NBA</sub-title>
-    <desc lang="en">ORL @ PHI (NBA) - Final</desc>
-    <category lang="en">NBA</category>
-  </programme>
-  <programme start="20261213010000 +0000" stop="20261213040000 +0000" channel="sports-daily-guide">
-    <title lang="en">GS @ CLE</title>
-    <sub-title lang="en">NBA</sub-title>
-    <desc lang="en">GS @ CLE (NBA) - Final</desc>
-    <category lang="en">NBA</category>
-  </programme>
-  <programme start="20261213010000 +0000" stop="20261213040000 +0000" channel="sports-daily-guide">
-    <title lang="en">STL @ DAL</title>
-    <sub-title lang="en">NHL on ESPN+/Blues App</sub-title>
-    <desc lang="en">STL @ DAL (NHL) - Final</desc>
-    <credits>
-      <presenter>ESPN+</presenter>
-      <presenter>Blues App</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261213010000 +0000" stop="20261213040000 +0000" channel="sports-daily-guide">
-    <title lang="en">KU @ CONN</title>
-    <sub-title lang="en">NCAA Basketball on Fox</sub-title>
-    <desc lang="en">KU @ CONN (NCAA Basketball) - Final</desc>
-    <credits>
-      <presenter>Fox</presenter>
-    </credits>
-    <category lang="en">NCAA Basketball</category>
-  </programme>
-  <programme start="20261213013000 +0000" stop="20261213043000 +0000" channel="sports-daily-guide">
-    <title lang="en">NY @ MIA</title>
-    <sub-title lang="en">NBA on ABC</sub-title>
-    <desc lang="en">NY @ MIA (NBA) - Final</desc>
-    <credits>
-      <presenter>ABC</presenter>
-    </credits>
-    <category lang="en">NBA</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213050000 +0000" channel="sports-daily-guide">
-    <title lang="en">MIN @ PHX</title>
-    <sub-title lang="en">NBA on Suns Live/Arizona's Family 3TV</sub-title>
-    <desc lang="en">MIN @ PHX (NBA) - Final</desc>
-    <credits>
-      <presenter>Suns Live</presenter>
-      <presenter>Arizona's Family 3TV</presenter>
-    </credits>
-    <category lang="en">NBA</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213050000 +0000" channel="sports-daily-guide">
-    <title lang="en">WSH @ COL</title>
-    <sub-title lang="en">NHL on ESPN+/MNMT2</sub-title>
-    <desc lang="en">WSH @ COL (NHL) - Final</desc>
-    <credits>
-      <presenter>ESPN+</presenter>
-      <presenter>MNMT2</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
   <programme start="20261213020000 +0000" stop="20261213050000 +0000" channel="sports-daily-guide">
     <title lang="en">STL @ VAN</title>
     <sub-title lang="en">MLS on Apple TV</sub-title>
@@ -316,50 +49,10 @@
     </credits>
     <category lang="en">MLS</category>
   </programme>
-  <programme start="20261213023000 +0000" stop="20261213053000 +0000" channel="sports-daily-guide">
-    <title lang="en">DEN @ UTAH</title>
-    <sub-title lang="en">NBA on KJZZ-TV/Jazz+</sub-title>
-    <desc lang="en">DEN @ UTAH (NBA) - Final</desc>
-    <credits>
-      <presenter>KJZZ-TV</presenter>
-      <presenter>Jazz+</presenter>
-    </credits>
-    <category lang="en">NBA</category>
-  </programme>
-  <programme start="20261213030000 +0000" stop="20261213060000 +0000" channel="sports-daily-guide">
-    <title lang="en">ATL @ POR</title>
-    <sub-title lang="en">NBA on KUNP 16/BlazerVision</sub-title>
-    <desc lang="en">ATL @ POR (NBA) - Final</desc>
-    <credits>
-      <presenter>KUNP 16</presenter>
-      <presenter>BlazerVision</presenter>
-    </credits>
-    <category lang="en">NBA</category>
-  </programme>
-  <programme start="20261213030000 +0000" stop="20261213060000 +0000" channel="sports-daily-guide">
-    <title lang="en">VAN @ LA</title>
-    <sub-title lang="en">NHL on ESPN+/ABTV</sub-title>
-    <desc lang="en">VAN @ LA (NHL) - Final</desc>
-    <credits>
-      <presenter>ESPN+</presenter>
-      <presenter>ABTV</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261213030000 +0000" stop="20261213060000 +0000" channel="sports-daily-guide">
-    <title lang="en">NSH @ SEA</title>
-    <sub-title lang="en">NHL on ESPN+/Scripps Sports</sub-title>
-    <desc lang="en">NSH @ SEA (NHL) - Final/OT</desc>
-    <credits>
-      <presenter>ESPN+</presenter>
-      <presenter>Scripps Sports</presenter>
-    </credits>
-    <category lang="en">NHL</category>
-  </programme>
-  <programme start="20261213030000 +0000" stop="20261213060000 +0000" channel="sports-daily-guide">
-    <title lang="en">WIN @ USU</title>
+  <programme start="20261213170000 +0000" stop="20261213200000 +0000" channel="sports-daily-guide">
+    <title lang="en">WCU @ UVA</title>
     <sub-title lang="en">NCAA Basketball on CW</sub-title>
-    <desc lang="en">WIN @ USU (NCAA Basketball) - Final</desc>
+    <desc lang="en">WCU @ UVA (NCAA Basketball) - Final</desc>
     <credits>
       <presenter>CW</presenter>
     </credits>
@@ -368,7 +61,7 @@
   <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="sports-daily-guide">
     <title lang="en">KC @ CIN</title>
     <sub-title lang="en">NFL on Fox</sub-title>
-    <desc lang="en">KC @ CIN (NFL) - 12/13 - 1:00 PM EST</desc>
+    <desc lang="en">KC @ CIN (NFL) - Final</desc>
     <credits>
       <presenter>Fox</presenter>
     </credits>
@@ -377,7 +70,7 @@
   <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="sports-daily-guide">
     <title lang="en">ATL @ CLE</title>
     <sub-title lang="en">NFL on CBS</sub-title>
-    <desc lang="en">ATL @ CLE (NFL) - 12/13 - 1:00 PM EST</desc>
+    <desc lang="en">ATL @ CLE (NFL) - Final</desc>
     <credits>
       <presenter>CBS</presenter>
     </credits>
@@ -386,7 +79,7 @@
   <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="sports-daily-guide">
     <title lang="en">TEN @ DET</title>
     <sub-title lang="en">NFL on Fox</sub-title>
-    <desc lang="en">TEN @ DET (NFL) - 12/13 - 1:00 PM EST</desc>
+    <desc lang="en">TEN @ DET (NFL) - Final</desc>
     <credits>
       <presenter>Fox</presenter>
     </credits>
@@ -395,7 +88,7 @@
   <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="sports-daily-guide">
     <title lang="en">CHI @ MIA</title>
     <sub-title lang="en">NFL on CBS</sub-title>
-    <desc lang="en">CHI @ MIA (NFL) - 12/13 - 1:00 PM EST</desc>
+    <desc lang="en">CHI @ MIA (NFL) - Final</desc>
     <credits>
       <presenter>CBS</presenter>
     </credits>
@@ -404,7 +97,7 @@
   <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="sports-daily-guide">
     <title lang="en">DEN @ NYJ</title>
     <sub-title lang="en">NFL on CBS</sub-title>
-    <desc lang="en">DEN @ NYJ (NFL) - 12/13 - 1:00 PM EST</desc>
+    <desc lang="en">DEN @ NYJ (NFL) - Final</desc>
     <credits>
       <presenter>CBS</presenter>
     </credits>
@@ -413,7 +106,7 @@
   <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="sports-daily-guide">
     <title lang="en">IND @ PHI</title>
     <sub-title lang="en">NFL on Fox</sub-title>
-    <desc lang="en">IND @ PHI (NFL) - 12/13 - 1:00 PM EST</desc>
+    <desc lang="en">IND @ PHI (NFL) - Final</desc>
     <credits>
       <presenter>Fox</presenter>
     </credits>
@@ -422,7 +115,7 @@
   <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="sports-daily-guide">
     <title lang="en">HOU @ WSH</title>
     <sub-title lang="en">NFL on CBS</sub-title>
-    <desc lang="en">HOU @ WSH (NFL) - 12/13 - 1:00 PM EST</desc>
+    <desc lang="en">HOU @ WSH (NFL) - Final/OT</desc>
     <credits>
       <presenter>CBS</presenter>
     </credits>
@@ -431,7 +124,7 @@
   <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="sports-daily-guide">
     <title lang="en">NO @ CAR</title>
     <sub-title lang="en">NFL on CBS</sub-title>
-    <desc lang="en">NO @ CAR (NFL) - 12/13 - 1:00 PM EST</desc>
+    <desc lang="en">NO @ CAR (NFL) - Final</desc>
     <credits>
       <presenter>CBS</presenter>
     </credits>
@@ -440,16 +133,63 @@
   <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="sports-daily-guide">
     <title lang="en">TB @ BAL</title>
     <sub-title lang="en">NFL on Fox</sub-title>
-    <desc lang="en">TB @ BAL (NFL) - 12/13 - 1:00 PM EST</desc>
+    <desc lang="en">TB @ BAL (NFL) - Final</desc>
     <credits>
       <presenter>Fox</presenter>
     </credits>
     <category lang="en">NFL</category>
   </programme>
+  <programme start="20261213180000 +0000" stop="20261213210000 +0000" channel="sports-daily-guide">
+    <title lang="en">BOS @ CAR</title>
+    <sub-title lang="en">NHL on CARNHL/NHL Net</sub-title>
+    <desc lang="en">BOS @ CAR (NHL) - Final</desc>
+    <credits>
+      <presenter>CARNHL</presenter>
+      <presenter>NHL Net</presenter>
+    </credits>
+    <category lang="en">NHL</category>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213220000 +0000" channel="sports-daily-guide">
+    <title lang="en">USC VS TTU</title>
+    <sub-title lang="en">NCAA Basketball on ESPN2</sub-title>
+    <desc lang="en">USC VS TTU (NCAA Basketball) - Final</desc>
+    <credits>
+      <presenter>ESPN2</presenter>
+    </credits>
+    <category lang="en">NCAA Basketball</category>
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213230000 +0000" channel="sports-daily-guide">
+    <title lang="en">BOS @ BKN</title>
+    <sub-title lang="en">NBA on DAZN (YES)</sub-title>
+    <desc lang="en">BOS @ BKN (NBA) - Final</desc>
+    <credits>
+      <presenter>DAZN (YES)</presenter>
+    </credits>
+    <category lang="en">NBA</category>
+  </programme>
+  <programme start="20261213203000 +0000" stop="20261213233000 +0000" channel="sports-daily-guide">
+    <title lang="en">TOR @ OKC</title>
+    <sub-title lang="en">NBA on KSBI/Thunder App</sub-title>
+    <desc lang="en">TOR @ OKC (NBA) - Final</desc>
+    <credits>
+      <presenter>KSBI</presenter>
+      <presenter>Thunder App</presenter>
+    </credits>
+    <category lang="en">NBA</category>
+  </programme>
+  <programme start="20261213203000 +0000" stop="20261213233000 +0000" channel="sports-daily-guide">
+    <title lang="en">LSU VS HOU</title>
+    <sub-title lang="en">NCAA Basketball on ESPN</sub-title>
+    <desc lang="en">LSU VS HOU (NCAA Basketball) - Final</desc>
+    <credits>
+      <presenter>ESPN</presenter>
+    </credits>
+    <category lang="en">NCAA Basketball</category>
+  </programme>
   <programme start="20261213210500 +0000" stop="20261214000500 +0000" channel="sports-daily-guide">
     <title lang="en">LAC @ LV</title>
     <sub-title lang="en">NFL on CBS</sub-title>
-    <desc lang="en">LAC @ LV (NFL) - 12/13 - 4:05 PM EST</desc>
+    <desc lang="en">LAC @ LV (NFL) - Final</desc>
     <credits>
       <presenter>CBS</presenter>
     </credits>
@@ -458,7 +198,7 @@
   <programme start="20261213212500 +0000" stop="20261214002500 +0000" channel="sports-daily-guide">
     <title lang="en">LAR @ SF</title>
     <sub-title lang="en">NFL on Fox</sub-title>
-    <desc lang="en">LAR @ SF (NFL) - 12/13 - 4:25 PM EST</desc>
+    <desc lang="en">LAR @ SF (NFL) - Final</desc>
     <credits>
       <presenter>Fox</presenter>
     </credits>
@@ -467,20 +207,94 @@
   <programme start="20261213212500 +0000" stop="20261214002500 +0000" channel="sports-daily-guide">
     <title lang="en">NYG @ SEA</title>
     <sub-title lang="en">NFL on Fox</sub-title>
-    <desc lang="en">NYG @ SEA (NFL) - 12/13 - 4:25 PM EST</desc>
+    <desc lang="en">NYG @ SEA (NFL) - Final</desc>
     <credits>
       <presenter>Fox</presenter>
     </credits>
     <category lang="en">NFL</category>
   </programme>
+  <programme start="20261213220000 +0000" stop="20261214010000 +0000" channel="sports-daily-guide">
+    <title lang="en">DET @ IND</title>
+    <sub-title lang="en">NBA on DAZN IND</sub-title>
+    <desc lang="en">DET @ IND (NBA) - Final</desc>
+    <credits>
+      <presenter>DAZN IND</presenter>
+    </credits>
+    <category lang="en">NBA</category>
+  </programme>
+  <programme start="20261213230000 +0000" stop="20261214020000 +0000" channel="sports-daily-guide">
+    <title lang="en">HOU @ CHI</title>
+    <sub-title lang="en">NBA</sub-title>
+    <desc lang="en">HOU @ CHI (NBA) - Final</desc>
+    <category lang="en">NBA</category>
+  </programme>
+  <programme start="20261213230000 +0000" stop="20261214020000 +0000" channel="sports-daily-guide">
+    <title lang="en">CBJ @ NYR</title>
+    <sub-title lang="en">NHL on ESPN+/MSG</sub-title>
+    <desc lang="en">CBJ @ NYR (NHL) - Final</desc>
+    <credits>
+      <presenter>ESPN+</presenter>
+      <presenter>MSG</presenter>
+    </credits>
+    <category lang="en">NHL</category>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261214030000 +0000" channel="sports-daily-guide">
+    <title lang="en">LAC @ SA</title>
+    <sub-title lang="en">NBA on DAZN SAS/ClipperVision</sub-title>
+    <desc lang="en">LAC @ SA (NBA) - Final/OT</desc>
+    <credits>
+      <presenter>DAZN SAS</presenter>
+      <presenter>ClipperVision</presenter>
+    </credits>
+    <category lang="en">NBA</category>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261214030000 +0000" channel="sports-daily-guide">
+    <title lang="en">ANA @ TOR</title>
+    <sub-title lang="en">NHL on ESPN+/KCOP</sub-title>
+    <desc lang="en">ANA @ TOR (NHL) - Final</desc>
+    <credits>
+      <presenter>ESPN+</presenter>
+      <presenter>KCOP</presenter>
+    </credits>
+    <category lang="en">NHL</category>
+  </programme>
+  <programme start="20261214010000 +0000" stop="20261214040000 +0000" channel="sports-daily-guide">
+    <title lang="en">TB @ STL</title>
+    <sub-title lang="en">NHL on ESPN+/The Spot - MTN</sub-title>
+    <desc lang="en">TB @ STL (NHL) - Final</desc>
+    <credits>
+      <presenter>ESPN+</presenter>
+      <presenter>The Spot - MTN</presenter>
+    </credits>
+    <category lang="en">NHL</category>
+  </programme>
+  <programme start="20261214010000 +0000" stop="20261214040000 +0000" channel="sports-daily-guide">
+    <title lang="en">UCLA @ WASH</title>
+    <sub-title lang="en">NCAA Basketball on BTN</sub-title>
+    <desc lang="en">UCLA @ WASH (NCAA Basketball) - Final</desc>
+    <credits>
+      <presenter>BTN</presenter>
+    </credits>
+    <category lang="en">NCAA Basketball</category>
+  </programme>
   <programme start="20261214012000 +0000" stop="20261214042000 +0000" channel="sports-daily-guide">
     <title lang="en">BUF @ GB</title>
     <sub-title lang="en">NFL on NBC</sub-title>
-    <desc lang="en">BUF @ GB (NFL) - 12/13 - 8:20 PM EST</desc>
+    <desc lang="en">BUF @ GB (NFL) - Final</desc>
     <credits>
       <presenter>NBC</presenter>
     </credits>
     <category lang="en">NFL</category>
+  </programme>
+  <programme start="20261214020000 +0000" stop="20261214050000 +0000" channel="sports-daily-guide">
+    <title lang="en">NO @ SAC</title>
+    <sub-title lang="en">NBA on GCSEN/Pelicans.com</sub-title>
+    <desc lang="en">NO @ SAC (NBA) - Final</desc>
+    <credits>
+      <presenter>GCSEN</presenter>
+      <presenter>Pelicans.com</presenter>
+    </credits>
+    <category lang="en">NBA</category>
   </programme>
   <programme start="20261215011500 +0000" stop="20261215041500 +0000" channel="sports-daily-guide">
     <title lang="en">PIT @ JAX</title>
@@ -564,12 +378,30 @@
     </credits>
     <category lang="en">NCAA Football</category>
   </programme>
+  <programme start="20261219210000 +0000" stop="20261220000000 +0000" channel="sports-daily-guide">
+    <title lang="en">SDAK @ SDST</title>
+    <sub-title lang="en">NCAA Football on ABC</sub-title>
+    <desc lang="en">SDAK @ SDST (NCAA Football) - 12/19 - 4:00 PM EST</desc>
+    <credits>
+      <presenter>ABC</presenter>
+    </credits>
+    <category lang="en">NCAA Football</category>
+  </programme>
   <programme start="20261220003000 +0000" stop="20261220033000 +0000" channel="sports-daily-guide">
     <title lang="en">TTU @ MIA</title>
     <sub-title lang="en">NCAA Football on TNT</sub-title>
     <desc lang="en">TTU @ MIA (NCAA Football) - 12/19 - 7:30 PM EST</desc>
     <credits>
       <presenter>TNT</presenter>
+    </credits>
+    <category lang="en">NCAA Football</category>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220040000 +0000" channel="sports-daily-guide">
+    <title lang="en">SFA @ MTST</title>
+    <sub-title lang="en">NCAA Football on ESPN2</sub-title>
+    <desc lang="en">SFA @ MTST (NCAA Football) - 12/19 - 8:00 PM EST</desc>
+    <credits>
+      <presenter>ESPN2</presenter>
     </credits>
     <category lang="en">NCAA Football</category>
   </programme>
