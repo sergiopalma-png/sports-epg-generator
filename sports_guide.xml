@@ -233,7 +233,7 @@
   <programme start="20261225170000 +0000" stop="20261225200000 +0000" channel="sports-daily-guide">
     <title lang="en">SA @ NY</title>
     <sub-title lang="en">NBA on ABC/ESPN</sub-title>
-    <desc lang="en">SA @ NY (NBA) - 12/25 - 12:00 PM EST</desc>
+    <desc lang="en">SA @ NY (NBA) - Final</desc>
     <credits>
       <presenter>ABC</presenter>
       <presenter>ESPN</presenter>
@@ -243,7 +243,7 @@
   <programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="sports-daily-guide">
     <title lang="en">GB @ CHI</title>
     <sub-title lang="en">NFL on Netflix</sub-title>
-    <desc lang="en">GB @ CHI (NFL) - 12/25 - 1:00 PM EST</desc>
+    <desc lang="en">GB @ CHI (NFL) - Final</desc>
     <credits>
       <presenter>Netflix</presenter>
     </credits>
@@ -252,7 +252,7 @@
   <programme start="20261225193000 +0000" stop="20261225223000 +0000" channel="sports-daily-guide">
     <title lang="en">MIA @ BOS</title>
     <sub-title lang="en">NBA on ABC/ESPN</sub-title>
-    <desc lang="en">MIA @ BOS (NBA) - 12/25 - 2:30 PM EST</desc>
+    <desc lang="en">MIA @ BOS (NBA) - Final</desc>
     <credits>
       <presenter>ABC</presenter>
       <presenter>ESPN</presenter>
@@ -262,7 +262,7 @@
   <programme start="20261225213000 +0000" stop="20261226003000 +0000" channel="sports-daily-guide">
     <title lang="en">BUF @ DEN</title>
     <sub-title lang="en">NFL on Netflix</sub-title>
-    <desc lang="en">BUF @ DEN (NFL) - 12/25 - 4:30 PM EST</desc>
+    <desc lang="en">BUF @ DEN (NFL) - Final</desc>
     <credits>
       <presenter>Netflix</presenter>
     </credits>
@@ -271,7 +271,7 @@
   <programme start="20261225220000 +0000" stop="20261226010000 +0000" channel="sports-daily-guide">
     <title lang="en">PHI @ LAL</title>
     <sub-title lang="en">NBA on ABC/ESPN</sub-title>
-    <desc lang="en">PHI @ LAL (NBA) - 12/25 - 5:00 PM EST</desc>
+    <desc lang="en">PHI @ LAL (NBA) - Final</desc>
     <credits>
       <presenter>ABC</presenter>
       <presenter>ESPN</presenter>
@@ -281,7 +281,7 @@
   <programme start="20261226010000 +0000" stop="20261226040000 +0000" channel="sports-daily-guide">
     <title lang="en">OKC @ MIN</title>
     <sub-title lang="en">NBA on ABC/ESPN</sub-title>
-    <desc lang="en">OKC @ MIN (NBA) - 12/25 - 8:00 PM EST</desc>
+    <desc lang="en">OKC @ MIN (NBA) - Final</desc>
     <credits>
       <presenter>ABC</presenter>
       <presenter>ESPN</presenter>
@@ -291,7 +291,7 @@
   <programme start="20261226011500 +0000" stop="20261226041500 +0000" channel="sports-daily-guide">
     <title lang="en">LAR @ SEA</title>
     <sub-title lang="en">NFL on Fox</sub-title>
-    <desc lang="en">LAR @ SEA (NFL) - 12/25 - 8:15 PM EST</desc>
+    <desc lang="en">LAR @ SEA (NFL) - Final</desc>
     <credits>
       <presenter>Fox</presenter>
     </credits>
@@ -300,7 +300,7 @@
   <programme start="20261226033000 +0000" stop="20261226063000 +0000" channel="sports-daily-guide">
     <title lang="en">DEN @ GS</title>
     <sub-title lang="en">NBA on ABC/ESPN</sub-title>
-    <desc lang="en">DEN @ GS (NBA) - 12/25 - 10:30 PM EST</desc>
+    <desc lang="en">DEN @ GS (NBA) - Final</desc>
     <credits>
       <presenter>ABC</presenter>
       <presenter>ESPN</presenter>
